@@ -38,6 +38,8 @@
 
 ## Decisions
 
+- 2026-12-08 — Logo: permitted; header logo of https://www.indevolt.com/ (https://www.indevolt.com/cdn/shop/files/logo.svg, copied as is to assets/logo.svg); the terms (/policies/terms-of-service, 'License to Use the Service') are a general ban on copying the Site Content, not a clause aimed at the logo or the marks; no brand or press page found; holder read in the same terms: Indevolt owns the Content including trademarks and logos (site operated by Power Genius GmbH, Taufkirchen).
+
 - **Versions**: 0.1.0 set once by hand when leaving the template (package,
   lock file, manifest, image tag `ghcr.io/lm1lc3n7/gladys-indevolt:0.1.0`), as
   for the sibling integrations; the Release workflow owns them from now on

@@ -43,3 +43,5 @@ decisions and what is left to check on a real battery.
 ## License
 
 Apache-2.0, see [LICENSE](LICENSE) and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+
+Indevolt and its logo are trademarks of Indevolt. This integration is unofficial and is not affiliated with, endorsed or sponsored by Indevolt.

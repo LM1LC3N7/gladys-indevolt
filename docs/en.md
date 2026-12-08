@@ -94,3 +94,5 @@ ever counted, every index goes through a guard:
 
 Nothing leaves your network: the integration only talks to the batteries,
 over local HTTP. The local API of the battery asks for no credentials.
+
+Indevolt and its logo are trademarks of Indevolt. This integration is unofficial and is not affiliated with, endorsed or sponsored by Indevolt.

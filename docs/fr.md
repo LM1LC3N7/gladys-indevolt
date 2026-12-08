@@ -100,3 +100,5 @@ Gladys compte chaque hausse d'un index en entier. Pour ne jamais compter une
 
 Rien ne sort de votre réseau : l'intégration ne parle qu'aux batteries, en
 HTTP local. L'API locale de la batterie ne demande aucun identifiant.
+
+Indevolt et son logo sont des marques d'Indevolt. Cette intégration est non officielle, sans lien avec Indevolt ni approuvée par Indevolt.

@@ -64,3 +64,5 @@ address parser (`src/config.js`) come from the sibling integrations
 [gladys-p1-monitor](https://github.com/LM1LC3N7/gladys-p1-monitor) and
 [gladys-imeon](https://github.com/LM1LC3N7/gladys-imeon), same project,
 Apache-2.0.
+
+Indevolt and its logo are trademarks of Indevolt. This integration is unofficial and is not affiliated with, endorsed or sponsored by Indevolt.
